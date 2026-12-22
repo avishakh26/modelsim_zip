@@ -1,0 +1,299 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/USER/Downloads/files/mips
+vadder
+Z1 !s110 1797961872
+!i10b 1
+!s100 jU`>zUANRlh4H92<]fA@j0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IZRHJO>Wm0gZQmlkziDU^J3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1797939120
+Z5 8components.v
+Z6 Fcomponents.v
+!i122 0
+L0 10 3
+Z7 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z8 !s108 1797961872.000000
+!s107 MIPS_SCP_tb.v|MIPS_SCP.v|memory.v|regfile.v|control.v|components.v|
+Z9 !s90 -reportprogress|300|components.v|control.v|regfile.v|memory.v|MIPS_SCP.v|MIPS_SCP_tb.v|
+!i113 1
+Z10 tCvgOpt 0
+valu
+R1
+!i10b 1
+!s100 lO<nMXQY]U<giCo4dfS`40
+R2
+I8Y8Ui63lM1O0@N:d=dlVb0
+R3
+R0
+R4
+R5
+R6
+!i122 0
+L0 28 18
+R7
+r1
+!s85 0
+31
+R8
+Z11 !s107 MIPS_SCP_tb.v|MIPS_SCP.v|memory.v|regfile.v|control.v|components.v|
+R9
+!i113 1
+R10
+valu_control
+R1
+!i10b 1
+!s100 Qi6HDm]U:N]9TeCEkRd1d2
+R2
+I?Lg@2>Z3KKkmV<X<l92]I2
+R3
+R0
+R4
+Z12 8control.v
+Z13 Fcontrol.v
+!i122 0
+L0 36 29
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vcontrol
+R1
+!i10b 1
+!s100 h6hX89Uj3kHV;nOKACRLC1
+R2
+Ia=VU`kXRTg>TFJMWiiW^41
+R3
+R0
+R4
+R12
+R13
+!i122 0
+L0 4 30
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vdata_mem
+R1
+!i10b 1
+!s100 e9D2]:cjDDiZe7aYVO4350
+R2
+IjW[]<nY>`_`=fW[IdJ4K]0
+R3
+R0
+R4
+Z14 8memory.v
+Z15 Fmemory.v
+!i122 0
+L0 14 10
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vinstr_mem
+R1
+!i10b 1
+!s100 g;<i9^lT?]UJlk^6cTSS82
+R2
+I7^o^S^^YCS>o4PKJ3lmb;2
+R3
+R0
+R4
+R14
+R15
+!i122 0
+L0 3 10
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vMIPS_SCP
+R1
+!i10b 1
+!s100 17U]l;4]g9^0WCPHD]>=z3
+R2
+I4^hMdFF9ICl5=RLNez7Ch2
+R3
+R0
+R4
+8MIPS_SCP.v
+FMIPS_SCP.v
+!i122 0
+L0 3 47
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+n@m@i@p@s_@s@c@p
+vMIPS_SCP_tb
+R1
+!i10b 1
+!s100 2j?>ezd^fo4dP8LFk1E793
+R2
+I4[3P1Z4z[MY[k=D37[oLA1
+R3
+R0
+R4
+8MIPS_SCP_tb.v
+FMIPS_SCP_tb.v
+!i122 0
+L0 2 32
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+n@m@i@p@s_@s@c@p_tb
+vmux2
+R1
+!i10b 1
+!s100 Q1VNiVZdlPS7`_n_<c^KH3
+R2
+Ib1;J02DzHUFYb98MzWgiS1
+R3
+R0
+R4
+R5
+R6
+!i122 0
+L0 14 4
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vpc_reg
+R1
+!i10b 1
+!s100 >I501>gm2I1e:LnTkczW53
+R2
+ITkzhG]MKCJ_aj_9bVC<ZH0
+R3
+R0
+R4
+R5
+R6
+!i122 0
+L0 4 5
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vregfile
+R1
+!i10b 1
+!s100 h:12?^^eK[gbXE0I67jUo1
+R2
+IFcj5QSLC5IT9njZ9PND9M0
+R3
+R0
+R4
+8regfile.v
+Fregfile.v
+!i122 0
+L0 2 16
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vshift_left2
+R1
+!i10b 1
+!s100 c38?Ni9mT9<UEZfjI3BQk1
+R2
+IE1<IoM[XHBHiM[XhCSZSm3
+R3
+R0
+R4
+R5
+R6
+!i122 0
+L0 24 3
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vsignext
+R1
+!i10b 1
+!s100 ]DT`:F87P9FN`DfQXXeX`3
+R2
+I>3Gb3d=1SW2^4V83L4gBK3
+R3
+R0
+R4
+R5
+R6
+!i122 0
+L0 20 3
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
